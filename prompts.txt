@@ -1,0 +1,6 @@
+5/27/2026
+- think about the following requirements
+    - make a sample of kaggle housing prices data using xgboost
+    - write demo program using scikitlearn to predict housing practice
+- document a plan using plan.md
+
